@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Varsha Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff0f5;
+            color: #333;
+        }
+
+        header {
+            background: #d63384;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background: #333;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            background: white;
+            margin: 25px;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        h2 {
+            color: #d63384;
+        }
+
+        button {
+            background: #d63384;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Portfolio</h1>
+    <p>Hello! I am Varsha ❤️</p>
+    <p>BCA Student | Future Software Professional</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! My name is Varsha.</p>
+    <p>I am a BCA student. I love learning new technologies
+    and creating websites.</p>
+</section>
+
+<section id="education">
+    <h2>My Education</h2>
+    <p>Bachelor of Computer Applications (BCA)</p>
+    <p>KLS BCA College, Haliyal</p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <p>HTML</p>
+    <p>CSS</p>
+    <p>Python</p>
+    <p>Machine Learning</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Thank you for visiting my website!</p>
+     <button onclick="showMessage()">
+    Contact Me
+</button>
+
+<script>
+function showMessage() {
+    let name = prompt("What is your name?");
+
+    if (name) {
+        alert("Hello " + name + "! Thank you for visiting my website ❤️");
+    }
+}
+</script>     
+</section>
+
+<footer>
+    <p>© 2026 Varsha Portfolio</p>
+</footer>
+
+</body>
+</html>
